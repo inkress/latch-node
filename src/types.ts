@@ -59,5 +59,5 @@ export interface LatchOptions {
   readonly onError?: (error: Error) => void;
 }
 
-export const DEFAULT_BASE_URL = "https://latch-edge.inkress.com";
+export const DEFAULT_BASE_URL = "https://edge.latchit.dev";
 export const DEFAULT_POLL_MS = 30_000;

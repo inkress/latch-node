@@ -2,7 +2,7 @@
 
 Latch server SDK for Node.js: evaluates feature flags in-process from a synced ruleset.
 
-[Latch](https://latch.inkress.com) is feature flags you can hand to the whole team.
+[Latch](https://latchit.dev) is feature flags you can hand to the whole team.
 
 ## Install
 
