@@ -9,7 +9,7 @@ import { createClient } from "@latch/node";
 
 const latch = createClient({
   serverKey: process.env["LATCH_SERVER_KEY"] ?? "",
-  baseUrl: process.env["LATCH_EDGE_URL"] ?? "https://latch-edge-dev.inkress.com",
+  baseUrl: process.env["LATCH_EDGE_URL"] ?? "https://edge.staging.latchit.dev",
   onError: (error) => {
     console.warn("latch:", error.message);
   },
